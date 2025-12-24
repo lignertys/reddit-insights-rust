@@ -1,0 +1,23 @@
+[package]
+name = "reddit-insights"
+version = "1.0.0"
+edition = "2021"
+authors = ["Reddit Insights <support@reddit-insights.com>"]
+description = "Official Rust SDK for the Reddit Insights API"
+license = "MIT"
+repository = "https://github.com/lignertys/reddit-insights-rust"
+homepage = "https://reddit-insights.com/developers"
+documentation = "https://docs.rs/reddit-insights"
+readme = "README.md"
+keywords = ["reddit", "insights", "api", "sdk", "semantic-search"]
+categories = ["api-bindings", "web-programming"]
+
+[dependencies]
+reqwest = { version = "0.11", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.0", features = ["rt-multi-thread", "macros"] }
+
+[dev-dependencies]
+tokio-test = "0.4"
+
